@@ -6,7 +6,7 @@ int main(int argc, char *argv[]) {
         return 0;
 
     int n = atoi(argv[1]);
-    long long nums[n-1];
+    unsigned long long nums[n-1];
 
     nums[0] = 1; nums[1] = 1;
 
